@@ -54,6 +54,7 @@ tap left and right to move the firefighter. touch the screen to put out fires on
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+
 firefighter hero node
 random walls moving down.
 game scene
@@ -62,6 +63,7 @@ firelord enemy node
 
 * SKS
   * [list SKS files you will need to create]
+
 character node.
 enemy node.
 random walls
@@ -76,30 +78,36 @@ random walls
 #### Week 1
 _planing your game_
 * [goals for the week]
+
 paper prototyping done. mapping out the game scene.
 
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
+
 getting all the randomly generated walls. and game controls down. hopefully adding the firewall add game scene.
 
 #### Week 3
 * [goals for the week]
+
 finishing the mini/game ads and then adding the sounds and boss stage.
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
+
 finishing out the boss stage and high score and maybe just maybe adding social aspects.
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+
 finishing out the polish and game play and making sure the game is ready to go for demo day.
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
 this week is a lie.. we only have 5 weeks.
 
 [Back to top ^](#)
