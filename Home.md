@@ -22,14 +22,17 @@ FIREfighter
 
 #### Objective
 [explain the goal of the game]
+
 Face the many challenges of a true hero. As a firefighter you navigate through the levels of a burning building as a raging fire grows behind you.  It is your job to save every baby you can along the way before the fire catches up to you forcing you yourself to be saved. As you get higher through the building you may encounter different challenges from putting out fires to chopping down doors in order to progress. And if you make it far enough you may have to fight the fire itself. Your goal is to get as far as you can through this infinitely burning building and see how many babies you can save along the way.
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
+
 the player taps left or right to navigate the open gaps to avoid getting pushed to the bottom of the game. along the way the player can collect nodes to add to the point value to increase their score and avoid losing.
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
+
 the player node will start in the middle of the screen and by default will move up towards the top of the screen. the stage will have walls will move down which will force the player node to move down towards the fire. along the way the player node will encounter crying babies as well as other obstacles. the further the player progresses the faster the walls will come down and forcing the player into the fire along the bottom of the screen forcing a game over.
 
 [Back to top ^](#)
@@ -40,10 +43,12 @@ the player node will start in the middle of the screen and by default will move 
 
 #### Scenes
 * [list the different scenes/screens used in the game]
+
 menu screen which loads to the game scene and then the minigame/obstacle/ad screens. and the game over/replay screen.
 
 #### Controls/Input
 [describe the control scheme used in the game]
+
 tap left and right to move the firefighter. touch the screen to put out fires on the doors and tap the doors to chop them down. move left and right to dodge the fires and tap extinguisher to shoot your fire extinguisher at fire lord.
 
 #### Classes/SKS
