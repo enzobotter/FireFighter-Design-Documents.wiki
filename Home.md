@@ -56,17 +56,35 @@ tap left and right to move the firefighter. touch the screen to put out fires on
   * [list classes needed and some basic information about required implementation]
 
 firefighter hero node
+
 random walls moving down.
+
+crying baby node
+
 game scene
-fire door ad
+
 firelord enemy node
+
+fireball node
+
+fire extinguisher node
+
+fireDoor ad
 
 * SKS
   * [list SKS files you will need to create]
 
 character node.
+
 enemy node.
+
 random walls
+
+fireball
+
+fire extinguisher blast
+
+fireDoor Ad
 
 [Back to top ^](#)
 
