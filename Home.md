@@ -104,17 +104,17 @@ paper prototyping done. mapping out the game scene.
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-getting all the randomly generated walls. and game controls down. hopefully adding the firewall add game scene.
+getting all the randomly generated walls. and game controls down. finish phase 1 and move on to phase 2.
 
 #### Week 3
 * [goals for the week]
 
-finishing the mini/game ads and then adding the sounds and boss stage.
+finish phase 2 adding the sounds and boss stage. and scoring
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
-finishing out the boss stage and high score and maybe just maybe adding social aspects.
+adding in menu splash screen. high score and maybe fire door ad minigame. and maybe.. just maybe, adding social aspects.
 
 #### Week 5
 _starting the polish_
