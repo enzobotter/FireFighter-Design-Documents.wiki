@@ -97,14 +97,14 @@ fireDoor Ad
 _planing your game_
 * [goals for the week]
 
-paper prototyping done. mapping out the game scene.
+paper prototyping done. mapping out the game scene. finished most of the game assets. started putting down the parameters for all the game.
 
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-getting all the randomly generated walls. and game controls down. finish phase 1 and move on to phase 2.
+getting all the randomly generated walls working properly. and game touch controls down. finish phase 1 and move on to phase 2.
 
 #### Week 3
 * [goals for the week]
