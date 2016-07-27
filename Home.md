@@ -104,23 +104,23 @@ paper prototyping done. mapping out the game scene. finished most of the game as
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-getting all the randomly generated walls working properly. and game touch controls down. finish phase 1 and move on to phase 2.
+getting all the randomly generated walls working properly. and game touch controls down. finish phase 1 and move on to phase 2. didnt quite get phase 1 done.
 
 #### Week 3
 * [goals for the week]
 
-finish phase 2 adding the sounds and boss stage. and scoring
+finishing phase 1 to ramp up game speed and added fire walls. which will also have ramped up spawn rate. scoring has been enabled. trying to finish this out to start phase 2.
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
-adding in menu splash screen. high score and maybe fire door ad minigame. and maybe.. just maybe, adding social aspects.
+adding in menu splash screen. high score and finishing phase 2. add boss battle.
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 
-finishing out the polish and game play and making sure the game is ready to go for demo day.
+finishing out the polish and game play and creating more pop to the design. and making sure the game is ready to go for demo day.
 
 #### Week 6
 _submitting to the App Store_
